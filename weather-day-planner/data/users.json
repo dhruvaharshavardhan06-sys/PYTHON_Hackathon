@@ -1,0 +1,204 @@
+{
+  "users": {
+    "harsha05": {
+      "username": "harsha05",
+      "display_name": "harsha",
+      "salt": "ca303204ad6ff3e9f804943838f832aa",
+      "password_hash": "14d70c01b89c3e5f4fbc0d7306cd9cdf4a557fee27483c0616a5fec64afc2e43",
+      "tasks": [
+        {
+          "id": "t-1",
+          "sample_key": "sample_t1",
+          "title": "Morning Run",
+          "environment": "outdoor",
+          "duration_hours": 1,
+          "priority": "High"
+        },
+        {
+          "id": "t-2",
+          "sample_key": "sample_t2",
+          "title": "Grocery & Errands",
+          "environment": "outdoor",
+          "duration_hours": 2,
+          "priority": "Medium"
+        },
+        {
+          "id": "t-3",
+          "sample_key": "sample_t3",
+          "title": "Deep Work / Coding",
+          "environment": "indoor",
+          "duration_hours": 3,
+          "priority": "High"
+        },
+        {
+          "id": "t-4",
+          "sample_key": "sample_t4",
+          "title": "Cook & Tidy Up",
+          "environment": "indoor",
+          "duration_hours": 1,
+          "priority": "Low"
+        }
+      ]
+    },
+    "_shivvv07_": {
+      "username": "_shivvv07_",
+      "display_name": "shiva",
+      "salt": "bfc7d3e2ebcc8325a87456033be13183",
+      "password_hash": "42508961af7168d2ae0b0251c25552b3d42e3837ebde38cdbb7e580425e92382",
+      "tasks": [
+        {
+          "id": "t-1",
+          "sample_key": "sample_t1",
+          "title": "Morning Run",
+          "environment": "outdoor",
+          "duration_hours": 1,
+          "priority": "High"
+        },
+        {
+          "id": "t-2",
+          "sample_key": "sample_t2",
+          "title": "Grocery & Errands",
+          "environment": "outdoor",
+          "duration_hours": 2,
+          "priority": "Medium"
+        },
+        {
+          "id": "t-3",
+          "sample_key": "sample_t3",
+          "title": "Deep Work / Coding",
+          "environment": "indoor",
+          "duration_hours": 3,
+          "priority": "High"
+        },
+        {
+          "id": "t-4",
+          "sample_key": "sample_t4",
+          "title": "Cook & Tidy Up",
+          "environment": "indoor",
+          "duration_hours": 1,
+          "priority": "Low"
+        }
+      ]
+    },
+    "varshith02": {
+      "username": "varshith02",
+      "display_name": "varshith",
+      "salt": "24adaf9d74b4b6bfe47362f2a85bfa2e",
+      "password_hash": "8722e4b71af2581f502a0706cfd67f02c03f1785b1609db7709a2d2e9ef70b40",
+      "tasks": [
+        {
+          "id": "t-1",
+          "sample_key": "sample_t1",
+          "title": "Morning Run",
+          "environment": "outdoor",
+          "duration_hours": 1,
+          "priority": "High"
+        },
+        {
+          "id": "t-2",
+          "sample_key": "sample_t2",
+          "title": "Grocery & Errands",
+          "environment": "outdoor",
+          "duration_hours": 2,
+          "priority": "Medium"
+        },
+        {
+          "id": "t-3",
+          "sample_key": "sample_t3",
+          "title": "Deep Work / Coding",
+          "environment": "indoor",
+          "duration_hours": 3,
+          "priority": "High"
+        },
+        {
+          "id": "t-4",
+          "sample_key": "sample_t4",
+          "title": "Cook & Tidy Up",
+          "environment": "indoor",
+          "duration_hours": 1,
+          "priority": "Low"
+        }
+      ]
+    },
+    "shiva02": {
+      "username": "shiva02",
+      "display_name": "shiva",
+      "salt": "98ff49b980c611de9945d6bfb3194ac5",
+      "password_hash": "c74a188230dd1c0176cb65a6ec11e1b03198ce8e9801f41ff8d2412dd8bbb24b",
+      "tasks": [
+        {
+          "id": "t-1",
+          "sample_key": "sample_t1",
+          "title": "Morning Run",
+          "environment": "outdoor",
+          "duration_hours": 1,
+          "priority": "High"
+        },
+        {
+          "id": "t-2",
+          "sample_key": "sample_t2",
+          "title": "Grocery & Errands",
+          "environment": "outdoor",
+          "duration_hours": 2,
+          "priority": "Medium"
+        },
+        {
+          "id": "t-3",
+          "sample_key": "sample_t3",
+          "title": "Deep Work / Coding",
+          "environment": "indoor",
+          "duration_hours": 3,
+          "priority": "High"
+        },
+        {
+          "id": "t-4",
+          "sample_key": "sample_t4",
+          "title": "Cook & Tidy Up",
+          "environment": "indoor",
+          "duration_hours": 1,
+          "priority": "Low"
+        }
+      ]
+    },
+    "dhruva06": {
+      "username": "dhruva06",
+      "display_name": "dhruva",
+      "salt": "e4f1e98d3190634767e99875f0371083",
+      "password_hash": "48f706e2a00196ec42c33d6284ed24afbef2a4efa82e560da52f85ba5f07cb82",
+      "tasks": [
+        {
+          "id": "t-1",
+          "sample_key": "sample_t1",
+          "title": "Morning Run",
+          "environment": "outdoor",
+          "duration_hours": 1,
+          "priority": "High"
+        },
+        {
+          "id": "t-2",
+          "sample_key": "sample_t2",
+          "title": "Grocery & Errands",
+          "environment": "outdoor",
+          "duration_hours": 2,
+          "priority": "Medium"
+        },
+        {
+          "id": "t-3",
+          "sample_key": "sample_t3",
+          "title": "Deep Work / Coding",
+          "environment": "outdoor",
+          "duration_hours": 3,
+          "priority": "High"
+        },
+        {
+          "id": "t-4",
+          "sample_key": "sample_t4",
+          "title": "Cook & Tidy Up",
+          "environment": "indoor",
+          "duration_hours": 1,
+          "priority": "Low"
+        }
+      ]
+    }
+  }
+}
